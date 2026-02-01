@@ -1,0 +1,1 @@
+# 25.-Calculate-the-mean-of-numbers-in-a-tuple
